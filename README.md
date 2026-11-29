@@ -5,6 +5,10 @@ DArt-B 8th Research Project Archiving
 
 LLM 프롬프트 인젝션 공격과 방어를 비교하는 학술제 연구 아카이브입니다. 현재는 저장소 구조를 먼저 구축한 단계이며, 최종 코드, 데이터 및 결과 검토 후 상세 내용을 확정합니다.
 
+## 관객 게임 링크
+
+https://mvpisq.streamlit.app/
+
 ## 연구 질문
 
 | 연구 질문 | 연구 주제 |
